@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,16 +8,16 @@
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 
-<body class="bg-[#101010] text-white">
+<body class="bg-[#ebe6e6] text-gray-900 dark:bg-[#101010] dark:text-white transition-colors duration-300 ">
 
-    <header class="fixed top-0 left-0 w-full z-50
-    bg-black/70 backdrop-blur-md border-b border-white/10">
+    <header class="fixed top-0 left-0 w-full z-50 bg-white/90
+    dark:bg-black/70 backdrop-blur-md border-b border-black/10 dark:border-white/10">
         <nav class="max-w-7xl mx-auto px-8 py-5
         flex justify-between items-center">
             <h1 class="text-2xl font-bold tracking-widest">
                 M<span class="text-[#A52A42]">.</span>S
             </h1>
-            <ul class="hidden md:flex gap-8 text-sm text-gray-300">
+            <ul class="hidden md:flex gap-8 text-sm text-gray-800 dark:text-gray-300">
                 <li><a href="#home" class="hover:text-[#C9A45C]">Home</a></li>
                 <li><a href="#about" class="hover:text-[#C9A45C]">About</a></li>
                 <li><a href="#skills" class="hover:text-[#C9A45C]">Skills</a></li>
@@ -25,9 +25,20 @@
                 <li><a href="#contact" class="hover:text-[#C9A45C]">Contact</a></li>
             </ul>
 
-            <a href="#contact" class="border border-[#C9A45C] text-[#C9A45C] px-5 py-2 text-sm hover:bg-[#C9A45C] hover:text-black transition">
-                 Let's Talk
-            </a>
+
+            <!--
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+</svg>
+
+            -->
+
+
+                <button id="btn" class="p-2 mx-3 border rounded-md text-gray-900 dark:text-white">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+                    </svg>
+                </button>
         </nav>
     </header>
 
@@ -35,14 +46,14 @@
     <section id="home" class="min-h-screen flex items-center pt-24">
         <div class="max-w-7xl mx-auto px-8 w-full grid md:grid-cols-2 gap-12 items-center">
             <div>
-                <p class="text-[#C9A45C] tracking-[5px] uppercase text-sm mb-6"> Welcome to my portfolio </p>
+                <p class=" text-[#A52A42] dark:text-[#C9A45C] tracking-[5px] uppercase text-sm mb-6"> Welcome to my portfolio </p>
                 <h1 class="text-5xl md:text-7xl font-bold leading-tight">
                     I'm <span class="text-[#A52A42]">Manizha</span>
                     <br>
                     Shansab
                 </h1>
-                <h2 class="text-xl md:text-2xl text-gray-300 mt-6"> Web Developer </h2>
-                <p class="text-gray-400 leading-8 mt-5 max-w-lg">
+                <h2 class="text-xl md:text-2xl text-gray-800 dark:text-gray-300 mt-6"> Web Developer </h2>
+                <p class="text-gray-900 dark:text-gray-400 leading-8 mt-5 max-w-lg">
                     A passionate learner exploring the world
                     of technology, web development and
                     cybersecurity. Always learning,
@@ -51,9 +62,9 @@
                 
                 <div class="flex gap-4 mt-9">
                     <a href="#projects" class="bg-[#A52A42] px-7 py-3 hover:bg-[#842035] transition"> Explore My Work </a>
-                    <a href="#contact" class="border border-[#C9A45C] text-[#C9A45C] px-7 py-3 hover:bg-[#C9A45C] hover:text-black transition"> Contact Me </a>
+                    <a href="#contact" class="border border-[#A52A42] text-[#A52A42] dark:border-[#C9A45C] dark:text-[#C9A45C] px-7 py-3 hover:bg-[#C9A45C] hover:text-black transition"> Contact Me </a>
                 </div>
-                <p class="text-gray-500 text-xs tracking-widest mt-12">  LEARN • CREATE • EVOLVE </p>
+                <p class="text-gray-600 dark:text-gray-500 text-xs tracking-widest mt-12">  LEARN • CREATE • EVOLVE </p>
 
             </div>
 
@@ -67,10 +78,11 @@
     </section>
 
 
-<section id="about" class="py-24 bg-[#151515]">
+
+<section id="about" class="py-24 bg-[#f8f4f4] dark:bg-[#151515]">
     <div class="max-w-7xl mx-auto px-8">
         <div class="mb-16">
-            <p class="text-[#C9A45C] tracking-[5px] text-sm mb-4"> GET TO KNOW ME </p>
+            <p class="text-[#A52A42] dark:text-[#C9A45C] tracking-[5px] text-sm mb-4"> GET TO KNOW ME </p>
             <h2 class="text-4xl md:text-5xl font-bold"> About <span class="text-[#A52A42]">Me</span> </h2>
             <div class="w-20 h-1 bg-[#A52A42] mt-5"></div>
         </div>
@@ -78,42 +90,43 @@
         <div class="grid md:grid-cols-2 gap-16 items-center">
             <div>
                 <h3 class="text-2xl font-semibold mb-6"> A Little About Myself </h3>
-                <p class="text-gray-400 leading-8 mb-5">
+                <p class="text-gray-800 dark:text-gray-400 leading-8 mb-5">
                     My name is Manizha Shansab. I am a Computer Science student with a strong interest in technology, creativity and continuous learning.
                 </p>
 
-                <p class="text-gray-400 leading-8 mb-5">
+                <p class="text-gray-800 dark:text-gray-400 leading-8 mb-5">
                     I enjoy exploring web development, learning new programming skills and discovering how technology works. I believe in personal growth, independence and creating meaningful things.
                 </p>
 
-                <p class="text-gray-400 leading-8">
+                <p class="text-gray-800 dark:text-gray-400 leading-8">
                     My goal is to become a skilled professional in the world of technology and build a successful future through knowledge and hard work.
                 </p>
             </div>
 
             <div class="grid grid-cols-2 gap-5">
 
-                <div class="bg-[#202020] border border-white/10 p-7 hover:border-[#A52A42] transition">
-                    <h4 class="text-[#C9A45C] text-3xl font-bold"> 01 </h4>
-                    <p class="text-white mt-3 font-semibold"> Education </p>
-                    <p class="text-gray-500 text-sm mt-2"> Computer Science </p>
+                <div class="bg-[#ebe6e6] dark:bg-[#202020] border border-black/10 dark:border-white/10 p-7 hover:border-b hover:border-[#A52A42] transition">
+                    <h4 class="text-[#A52A42] dark:text-[#C9A45C] text-3xl font-bold"> 01 </h4>
+                    <p class="text-gray-900 dark:text-white mt-3 font-semibold"> Education </p>
+                    <p class="text-gray-800 dark:text-gray-500 text-sm mt-2"> Computer Science </p>
                 </div>
 
-                <div class="bg-[#202020] border border-white/10 p-7 hover:border-[#A52A42] transition"> <h4 class="text-[#C9A45C] text-3xl font-bold"> 02 </h4>
-                    <p class="text-white mt-3 font-semibold"> Creativity </p>
-                    <p class="text-gray-500 text-sm mt-2"> Design & Ideas </p>
+                <div class="bg-[#ebe6e6] dark:bg-[#202020] border border-black/10 dark:border-white/10 p-7 hover:border-b hover:border-[#A52A42] transition"> 
+                    <h4 class="text-[#A52A42] dark:text-[#C9A45C] text-3xl font-bold"> 02 </h4>
+                    <p class="text-gray-900 dark:text-white mt-3 font-semibold"> Creativity </p>
+                    <p class="text-gray-800 dark:text-gray-500 text-sm mt-2"> Design & Ideas </p>
                 </div>
 
-                <div class="bg-[#202020] border border-white/10 p-7 hover:border-[#A52A42] transition">
-                    <h4 class="text-[#C9A45C] text-3xl font-bold"> 03 </h4>
-                    <p class="text-white mt-3 font-semibold"> Interests </p>
-                    <p class="text-gray-500 text-sm mt-2"> Programming & Security </p>
+                <div class="bg-[#ebe6e6] dark:bg-[#202020] border border-black/10 dark:border-white/10 p-7 hover:border-b hover:border-[#A52A42] transition">
+                    <h4 class="text-[#A52A42] dark:text-[#C9A45C] text-3xl font-bold"> 03 </h4>
+                    <p class="text-gray-900 dark:text-white mt-3 font-semibold"> Interests </p>
+                    <p class="text-gray-800 dark:text-gray-500 text-sm mt-2"> Programming & Security </p>
                 </div>
 
-                <div class="bg-[#202020] border border-white/10 p-7 hover:border-[#A52A42] transition">
-                    <h4 class="text-[#C9A45C] text-3xl font-bold"> 04  </h4>
-                    <p class="text-white mt-3 font-semibold"> Mindset </p>
-                    <p class="text-gray-500 text-sm mt-2"> Learn & Grow </p>
+                <div class="bg-[#ebe6e6] dark:bg-[#202020] border border-black/10 dark:border-white/10 p-7 hover:border-b hover:border-[#A52A42] transition">
+                    <h4 class="text-[#A52A42] dark:text-[#C9A45C] text-3xl font-bold"> 04  </h4>
+                    <p class="text-gray-900 dark:text-white mt-3 font-semibold"> Mindset </p>
+                    <p class="text-gray-800 dark:text-gray-500 text-sm mt-2"> Learn & Grow </p>
                 </div>
             </div>
         </div>
@@ -121,10 +134,10 @@
 </section>
 
 
-<section id="skills" class="py-24 bg-[#101010]">
+<section id="skills" class="bg-[#ebe6e6]  py-24  dark:bg-[#101010]">
     <div class="max-w-7xl mx-auto px-8">
         <div class="mb-16">
-            <p class="text-[#C9A45C] tracking-[5px] text-sm mb-4"> WHAT I CAN DO </p>
+            <p class="text-[#A52A42]  dark:text-[#C9A45C] tracking-[5px] text-sm mb-4"> WHAT I CAN DO </p>
             <h2 class="text-4xl md:text-5xl font-bold">  My <span class="text-[#A52A42]">Skills</span> </h2>
             <div class="w-20 h-1 bg-[#A52A42] mt-5"></div>
         </div>
@@ -135,62 +148,62 @@
         <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
 
 
-            <div class="bg-[#1A1A1A] p-7 border border-white/10
+            <div class="bg-[#f8f4f4] dark:bg-[#1A1A1A] p-7 border border-black/10 dark:border-white/10
             hover:border-[#A52A42] transition group">
                 <div class="text-3xl text-[#E44D26] mb-5">
                     <i data-lucide="code"></i>
                 </div>
                 <h4 class="text-xl font-bold mb-3">HTML5</h4>
-                <p class="text-gray-400 text-sm leading-7"> Building structured and semantic web pages using HTML elements. </p>
+                <p class="text-gray-800 dark:text-gray-400 text-sm leading-7"> Building structured and semantic web pages using HTML elements. </p>
             </div>
 
-            <div class="bg-[#1A1A1A] p-7 border border-white/10
+            <div class="bg-[#f8f4f4] dark:bg-[#1A1A1A] p-7 border border-white/10
             hover:border-[#A52A42] transition">
                 <div class="text-3xl text-[#1572B6] mb-5">
                     <i data-lucide="palette"></i>
                 </div>
                 <h4 class="text-xl font-bold mb-3">CSS3</h4>
-                <p class="text-gray-400 text-sm leading-7"> Designing responsive layouts, styling and visual web experiences. </p>
+                <p class="text-gray-800 dark:text-gray-400 text-sm leading-7"> Designing responsive layouts, styling and visual web experiences. </p>
             </div>
 
 
-            <div class="bg-[#1A1A1A] p-7 border border-white/10
+            <div class="bg-[#f8f4f4] dark:bg-[#1A1A1A] p-7 border border-white/10
             hover:border-[#A52A42] transition">
                 <div class="text-3xl text-[#D6B52C] mb-5">
                     <i data-lucide="braces"></i>
                 </div>
                 <h4 class="text-xl font-bold mb-3">JavaScript</h4>
-                <p class="text-gray-400 text-sm leading-7"> Creating interactive web pages and dynamic functionality. </p>
+                <p class="text-gray-800 dark:text-gray-400 text-sm leading-7"> Creating interactive web pages and dynamic functionality. </p>
             </div>
 
 
-            <div class="bg-[#1A1A1A] p-7 border border-white/10
+            <div class="bg-[#f8f4f4] dark:bg-[#1A1A1A] p-7 border border-white/10
             hover:border-[#A52A42] transition">
                 <div class="text-3xl text-[#38BDF8] mb-5">
                     <i data-lucide="wind"></i>
                 </div>
                 <h4 class="text-xl font-bold mb-3">Tailwind CSS</h4>
-                <p class="text-gray-400 text-sm leading-7"> Building modern and responsive interfaces using utility classes. </p>
+                <p class="text-gray-800 dark:text-gray-400 text-sm leading-7"> Building modern and responsive interfaces using utility classes. </p>
             </div>
 
 
-            <div class="bg-[#1A1A1A] p-7 border border-white/10
+            <div class="bg-[#f8f4f4] dark:bg-[#1A1A1A] p-7 border border-white/10
             hover:border-[#A52A42] transition">
                 <div class="text-3xl text-[#F05032] mb-5">
                     <i data-lucide="git-branch"></i>
                 </div>
                 <h4 class="text-xl font-bold mb-3">Git</h4>
-                <p class="text-gray-400 text-sm leading-7"> Managing code versions and tracking project changes. </p>
+                <p class="text-gray-800 dark:text-gray-400 text-sm leading-7"> Managing code versions and tracking project changes. </p>
             </div>
 
 
-            <div class="bg-[#1A1A1A] p-7 border border-white/10
+            <div class="bg-[#f8f4f4] dark:bg-[#1A1A1A] p-7 border border-white/10
             hover:border-[#A52A42] transition">
                 <div class="text-3xl text-white mb-5">
                     <i data-lucide="github"></i>
                 </div>
                 <h4 class="text-xl font-bold mb-3">GitHub</h4>
-                <p class="text-gray-400 text-sm leading-7"> Hosting repositories and sharing programming projects.</p>
+                <p class="text-gray-800 dark:text-gray-400 text-sm leading-7"> Hosting repositories and sharing programming projects.</p>
             </div>
 
         </div>
@@ -199,17 +212,17 @@
         <div class="mt-20">
             <h3 class="text-2xl font-semibold mb-8"> Professional Skills </h3>
             <div class="flex flex-wrap gap-4">
-                <span class="px-6 py-3 bg-[#1A1A1A] border border-[#A52A42]/50 text-gray-300"> Leadership</span>
+                <span class="px-6 py-3 bg-[#f8f4f4] dark:bg-[#1A1A1A] border border-[#A52A42]/50 text-gray-800 dark:text-gray-300"> Leadership</span>
 
-                <span class="px-6 py-3 bg-[#1A1A1A]  border border-[#A52A42]/50 text-gray-300"> Communication </span>
+                <span class="px-6 py-3 bg-[#f8f4f4] dark:bg-[#1A1A1A]  border border-[#A52A42]/50 text-gray-800 dark:text-gray-300"> Communication </span>
 
-                <span class="px-6 py-3 bg-[#1A1A1A] border border-[#A52A42]/50 text-gray-300">  Teamwork </span>
+                <span class="px-6 py-3 bg-[#f8f4f4] dark:bg-[#1A1A1A] border border-[#A52A42]/50 text-gray-800 dark:text-gray-300">  Teamwork </span>
 
-                <span class="px-6 py-3 bg-[#1A1A1A] border border-[#A52A42]/50 text-gray-300"> Problem Solving </span>
+                <span class="px-6 py-3 bg-[#f8f4f4] dark:bg-[#1A1A1A] border border-[#A52A42]/50 text-gray-800 dark:text-gray-300"> Problem Solving </span>
 
-                <span class="px-6 py-3 bg-[#1A1A1A] border border-[#A52A42]/50 text-gray-300"> Time Management </span>
+                <span class="px-6 py-3 bg-[#f8f4f4] dark:bg-[#1A1A1A] border border-[#A52A42]/50 text-gray-800 dark:text-gray-300"> Time Management </span>
 
-                <span class="px-6 py-3 bg-[#1A1A1A] border border-[#A52A42]/50 text-gray-300"> Teaching </span>
+                <span class="px-6 py-3 bg-[#f8f4f4] dark:bg-[#1A1A1A] border border-[#A52A42]/50 text-gray-800 dark:text-gray-300"> Teaching </span>
             </div>
         </div>
 
@@ -218,29 +231,29 @@
             <h3 class="text-2xl font-semibold mb-8">  Languages </h3>
             <div class="grid sm:grid-cols-2 gap-6">
 
-                <div class="bg-[#1A1A1A] p-6 border border-white/10">
+                <div class="bg-[#f8f4f4] dark:bg-[#1A1A1A] p-6 border border-[#A52A42]/50 dark:border-white/10">
                     <h4 class="text-lg font-semibold">Dari</h4>
-                    <p class="text-[#C9A45C] text-sm mt-2"> Native </p>
+                    <p class="text-gray-700 dark:text-[#C9A45C] text-sm mt-2"> Native </p>
                 </div>
 
-                <div class="bg-[#1A1A1A] p-6 border border-white/10">
+                <div class="bg-[#f8f4f4] dark:bg-[#1A1A1A] p-6 border border-[#A52A42]/50 dark:border-white/10">
                     <h4 class="text-lg font-semibold">English</h4>
-                    <p class="text-[#C9A45C] text-sm mt-2"> Upper-Intermediate </p>
+                    <p class="text-gray-700 dark:text-[#C9A45C] text-sm mt-2"> Upper-Intermediate </p>
                 </div>
 
-                <div class="bg-[#1A1A1A] p-6 border border-white/10">
+                <div class="bg-[#f8f4f4] dark:bg-[#1A1A1A] p-6 border border-[#A52A42]/50 dark:border-white/10">
                     <h4 class="text-lg font-semibold">Arabic</h4>
-                    <p class="text-[#C9A45C] text-sm mt-2"> Pre-Intermediate </p>
+                    <p class="text-gray-700 dark:text-[#C9A45C] text-sm mt-2"> Pre-Intermediate </p>
                 </div>
 
-                <div class="bg-[#1A1A1A] p-6 border border-white/10">
+                <div class="bg-[#f8f4f4] dark:bg-[#1A1A1A] p-6 border border-[#A52A42]/50 dark:border-white/10">
                     <h4 class="text-lg font-semibold">Japanese</h4>
-                    <p class="text-[#C9A45C] text-sm mt-2"> Beginner </p>
+                    <p class="text-gray-700 dark:text-[#C9A45C] text-sm mt-2"> Beginner </p>
                 </div>
 
-                <div class="bg-[#1A1A1A] p-6 border border-white/10">
+                <div class="bg-[#f8f4f4] dark:bg-[#1A1A1A] p-6 border border-[#A52A42]/50 dark:border-white/10">
                     <h4 class="text-lg font-semibold">Pashto</h4>
-                    <p class="text-[#C9A45C] text-sm mt-2"> Intermediate </p>
+                    <p class="text-gray-700 dark:text-[#C9A45C] text-sm mt-2"> Intermediate </p>
                 </div>
             </div>
         </div>
@@ -249,10 +262,11 @@
 
 
 
-<section id="projects" class="py-24 bg-[#151515]">
+
+<section id="projects" class="py-24 bg-[#f8f4f4] dark:bg-[#151515]">
     <div class="max-w-7xl mx-auto px-8">
         <div class="mb-16">
-            <p class="text-[#C9A45C] tracking-[5px] text-sm mb-4"> MY RECENT WORK </p>
+            <p class="text-gray-700 dark:text-[#C9A45C] tracking-[5px] text-sm mb-4"> MY RECENT WORK </p>
 
             <h2 class="text-4xl md:text-5xl font-bold">  My <span class="text-[#A52A42]">Projects</span> </h2>
             <div class="w-20 h-1 bg-[#A52A42] mt-5"></div>
@@ -262,59 +276,59 @@
 
 
 
-    <div class="bg-[#1A1A1A] border border-white/10 hover:border-[#A52A42] transition group overflow-hidden">
-        <div class="h-52 bg-[#252525] overflow-hidden">
+    <div class="bg-[#ebe6e6] dark:bg-[#1A1A1A] border border-black/10 dark:border-white/10 hover:border-[#A52A42] transition group overflow-hidden">
+        <div class="h-52 bg-[#ebe6e6] dark:bg-[#252525] overflow-hidden">
              <img src="images/boo.png" alt="Book Haven Website" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
         </div>
         <div class="p-6">
             <h3 class="text-xl font-bold mb-3">Book Haven</h3>
-            <p class="text-gray-400 text-sm leading-7 mb-5"> A modern library website with book collections, categories and real-time search functionality.
+            <p class="text-gray-800 dark:text-gray-400 text-sm leading-7 mb-5"> A modern library website with book collections, categories and real-time search functionality.
             </p>
-            <p class="text-[#C9A45C] text-xs mb-6">  HTML · Tailwind CSS · JavaScript </p>
-            <a href="#" class="text-sm text-white hover:text-[#C9A45C]"> View Project → </a>
+            <p class="text-[#A52A42] dark:text-[#C9A45C] text-xs mb-6">  HTML · Tailwind CSS · JavaScript </p>
+            <a href="#" class="text-sm text-black dark:text-white hover:text-[#A52A42] dark:hover:text-[#C9A45C]"> View Project → </a>
         </div>
     </div>
 
 
 
-    <div class="bg-[#1A1A1A] border border-white/10 hover:border-[#A52A42] transition group overflow-hidden">
-        <div class="h-52 bg-[#252525] overflow-hidden">
+    <div class="bg-[#ebe6e6] dark:bg-[#1A1A1A] border border-black/10 dark:border-white/10 hover:border-[#A52A42] transition group overflow-hidden">
+        <div class="h-52 bg-[#ebe6e6] dark:bg-[#252525] overflow-hidden">
             <img src="images/tra.png" alt="Travel Website" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
         </div>
         <div class="p-6">
             <h3 class="text-xl font-bold mb-3">Travel Website</h3>
-            <p class="text-gray-400 text-sm leading-7 mb-5">  An interactive travel website featuring country selection and image slideshows.
+            <p class="text-gray-800 dark:text-gray-400 text-sm leading-7 mb-5">  An interactive travel website featuring country selection and image slideshows.
             </p>
-            <p class="text-[#C9A45C] text-xs mb-6"> HTML · CSS · JavaScript </p>
-            <a href="#" class="text-sm text-white hover:text-[#C9A45C]"> View Project → </a>
+            <p class="text-[#A52A42] dark:text-[#C9A45C] text-xs mb-6"> HTML · CSS · JavaScript </p>
+            <a href="#" class="text-sm text-black dark:text-white hover:text-[#A52A42] dark:hover:text-[#C9A45C]"> View Project → </a>
         </div>
     </div>
 
 
-    <div class="bg-[#1A1A1A] border border-white/10 hover:border-[#A52A42] transition group overflow-hidden">
-        <div class="h-52 bg-[#252525] overflow-hidden">
+    <div class="bg-[#ebe6e6] dark:bg-[#1A1A1A] border border-black/10 dark:border-white/10 hover:border-[#A52A42] transition group overflow-hidden">
+        <div class="h-52 bg-[#ebe6e6] dark:bg-[#252525] overflow-hidden">
             <img src="images/cal.png" alt="Calculator Project" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
         </div>
         <div class="p-6">
             <h3 class="text-xl font-bold mb-3">JavaScript Calculator</h3>
-            <p class="text-gray-400 text-sm leading-7 mb-5"> A simple calculator designed to perform  basic mathematical operations. </p>
-            <p class="text-[#C9A45C] text-xs mb-6">  HTML · CSS · JavaScript </p>
-            <a href="#" class="text-sm text-white hover:text-[#C9A45C]"> View Project → </a>
+            <p class="text-gray-800 dark:text-gray-400 text-sm leading-7 mb-5"> A simple calculator designed to perform  basic mathematical operations. </p>
+            <p class="text-[#A52A42] dark:text-[#C9A45C] text-xs mb-6">  HTML · CSS · JavaScript </p>
+            <a href="#" class="text-sm text-black dark:text-white hover:text-[#A52A42] dark:hover:text-[#C9A45C]"> View Project → </a>
         </div>
     </div>
 
 
-    <div class="bg-[#1A1A1A] border border-white/10
+    <div class="bg-[#ebe6e6] dark:bg-[#1A1A1A] border border-black/10 dark:border-white/10
     hover:border-[#A52A42] transition group overflow-hidden">
-        <div class="h-52 bg-[#252525] overflow-hidden">
-            <img src="images/portfolio.png" alt="Personal Portfolio" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+        <div class="h-52 bg-[#ebe6e6] dark:bg-[#252525] overflow-hidden">
+            <img src="images/por.png" alt="Personal Portfolio" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
         </div>
         <div class="p-6">
             <h3 class="text-xl font-bold mb-3">Personal Portfolio</h3>
-            <p class="text-gray-400 text-sm leading-7 mb-5"> A personal website showcasing my skills, projects and professional background.
+            <p class="text-gray-800 dark:text-gray-400 text-sm leading-7 mb-5"> A personal website showcasing my skills, projects and professional background.
             </p>
-            <p class="text-[#C9A45C] text-xs mb-6"> HTML · Tailwind CSS · JavaScript </p>
-            <a href="#" class="text-sm text-white hover:text-[#C9A45C]">  View Project → </a>
+            <p class="text-[#A52A42] dark:text-[#C9A45C] text-xs mb-6"> HTML · Tailwind CSS · JavaScript </p>
+            <a href="#" class="text-sm text-black dark:text-white hover:text-[#A52A42] dark:hover:text-[#C9A45C]">  View Project → </a>
         </div>
     </div>
 </div>
@@ -323,11 +337,13 @@
 
 
 
-<section id="contact" class="py-24 bg-[#101010]">
+
+
+<section id="contact" class="py-24 bg-[#ebe6e6] dark:bg-[#101010]">
     <div class="max-w-7xl mx-auto px-8">
 
         <div class="mb-16">
-            <p class="text-[#C9A45C] tracking-[5px] text-sm mb-4"> GET IN TOUCH </p>
+            <p class="text-[#A52A42] dark:text-[#C9A45C] tracking-[5px] text-sm mb-4"> GET IN TOUCH </p>
             <h2 class="text-4xl md:text-5xl font-bold">
                 Contact <span class="text-[#A52A42]">Me</span>
             </h2>
@@ -337,38 +353,39 @@
 
             <div>
                 <h3 class="text-2xl font-semibold mb-5"> Let's Connect </h3>
-                <p class="text-gray-400 leading-8 mb-8"> I am always interested in learning, collaborating and exploring new opportunities. Feel free to get in touch with me. </p>
+                <p class="text-gray-800 dark:text-gray-400 leading-8 mb-8"> I am always interested in learning, collaborating and exploring new opportunities. Feel free to get in touch with me. </p>
                 <div class="space-y-6">
                     <div>
-                        <p class="text-[#C9A45C] text-sm mb-2">  Email </p>
-                        <p class="text-gray-300"> shansabmanizha@gmail.com </p>
+                        <p class="text-[#A52A42] dark:text-[#C9A45C] text-sm mb-2">  Email </p>
+                        <p class="text-gray-800 dark:text-gray-300"> shansabmanizha@gmail.com </p>
                     </div>
                     <div>
-                        <p class="text-[#C9A45C] text-sm mb-2">  Location </p>
-                        <p class="text-gray-300"> Afghanistan </p>
+                        <p class="text-[#A52A42] dark:text-[#C9A45C] text-sm mb-2">  Location </p>
+                        <p class="text-gray-800 dark:text-gray-300"> Afghanistan </p>
                     </div>
                     <div>
-                        <p class="text-[#C9A45C] text-sm mb-2"> GitHub </p>
-                        <a href="https://github.com/manizhashansab" class="text-gray-300 hover:text-[#C9A45C]"> Visit My GitHub </a>
+                        <p class="text-[#A52A42] dark:text-[#C9A45C] text-sm mb-2"> GitHub </p>
+                        <a href="https://github.com/manizhashansab" class="text-gray-800 dark:text-gray-300 hover:text-[#C9A45C]"> Visit My GitHub </a>
                     </div>
                 </div>
             </div>
 
 
-            <form class="bg-[#1A1A1A] p-8 border border-white/10">
+            <form action="https://formsubmit.co/shansabmanizha@gmail.com" method="POST" class="bg-[#f8f4f4] dark:bg-[#1A1A1A] p-8 border border-black/10 dark:border-white/10">
+                <input type="hidden" name="_subject" value="New Message From Portfolio">
                 <div class="mb-6">
                     <label class="block text-sm mb-3"> Your Name </label>
-                    <input type="text" placeholder="Enter your name" class="w-full bg-[#101010] border border-white/10 p-4 text-white outline-none focus:border-[#A52A42]">
+                    <input type="text" name="name" placeholder="Enter your name" required class="w-full dark:bg-[#101010] border border-black/10 dark:border-white/10 p-4 text-black dark:text-white outline-none focus:border-[#A52A42]">
                 </div>
 
                 <div class="mb-6">
                     <label class="block text-sm mb-3"> Your Email </label>
-                    <input type="email" placeholder="Enter your email" class="w-full bg-[#101010] border border-white/10 p-4 text-white outline-none focus:border-[#A52A42]">
+                    <input type="email" name="email" placeholder="Enter your email" required class="w-full dark:bg-[#101010] border border-black/10 dark:border-white/10 p-4 text-black dark:text-white outline-none focus:border-[#A52A42]">
                 </div>
 
                 <div class="mb-6">
                     <label class="block text-sm mb-3"> Message </label>
-                    <textarea rows="5" placeholder="Write your message..." class="w-full bg-[#101010] border border-white/10 p-4 text-white outline-none resize-none focus:border-[#A52A42]"></textarea>
+                    <textarea name="message" rows="5" placeholder="Write your message..." required class="w-full dark:bg-[#101010] border border-black/10 dark:border-white/10 p-4 text-black dark:text-white outline-none focus:border-[#A52A42]"></textarea>
                 </div>
 
                 <button type="submit" class="w-full bg-[#A52A42] hover:bg-[#852035] text-white py-4 transition"> Send Message </button>
@@ -378,35 +395,33 @@
 </section>
 
 
-<footer class="bg-[#0A0A0A] border-t border-white/10 py-10">
+<footer class="bg-[#f8f4f4] dark:bg-[#0A0A0A] border-t border-black/10 dark:border-white/10 py-10">
     <div class="max-w-7xl mx-auto px-8">
-        <div class="flex flex-col md:flex-row
-        justify-between items-center gap-6">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-6">
 
-            
             <div>
                 <h2 class="text-2xl font-bold"> Manizha <span class="text-[#A52A42]">Shansab</span></h2>
-                <p class="text-gray-500 text-sm mt-2"> Web Developer & Computer Science Student</p>
+                <p class="text-gray-800 dark:text-gray-500 text-sm mt-2"> Web Developer & Computer Science Student</p>
             </div>
 
             <div class="flex flex-wrap justify-center gap-6 text-sm">
-                <a href="#home" class="text-gray-400 hover:text-[#C9A45C]">Home</a>
-                <a href="#about" class="text-gray-400 hover:text-[#C9A45C]">About</a>
-                <a href="#skills" class="text-gray-400 hover:text-[#C9A45C]">Skills</a>
-                <a href="#projects" class="text-gray-400 hover:text-[#C9A45C]">Projects</a>
-                <a href="#contact" class="text-gray-400 hover:text-[#C9A45C]">Contact</a>
+                <a href="#home" class="text-gray-600 dark:text-gray-400 hover:text-[#A52A42] dark:hover:text-[#C9A45C]">Home</a>
+                <a href="#about" class="text-gray-600 dark:text-gray-400 hover:text-[#A52A42] dark:hover:text-[#C9A45C]">About</a>
+                <a href="#skills" class="text-gray-600 dark:text-gray-400 hover:text-[#A52A42] dark:hover:text-[#C9A45C]">Skills</a>
+                <a href="#projects" class="text-gray-600 dark:text-gray-400 hover:text-[#A52A42] dark:hover:text-[#C9A45C]">Projects</a>
+                <a href="#contact" class="text-gray-600 dark:text-gray-400 hover:text-[#A52A42] dark:hover:text-[#C9A45C]">Contact</a>
             </div>
         </div>
 
-        <div class="border-t border-white/10 mt-8 pt-6  text-center">
-            <p class="text-gray-500 text-sm">© 2026 Manizha Shansab. All Rights Reserved. </p>
-            <p class="text-[#C9A45C] text-xs mt-3"> Designed & Developed by Manizha </p>
+        <div class="border-t border-black/10 dark:border-white/10 mt-8 pt-6  text-center">
+            <p class="text-gray-700 dark:text-gray-500 text-sm">© 2026 Manizha Shansab. All Rights Reserved. </p>
+            <p class="text-[#A52A42] dark:text-[#C9A45C] text-xs mt-3"> Designed & Developed by Manizha </p>
         </div>
     </div>
 </footer>
 
 <script>lucide.createIcons();</script>
-    <script src="js/main.js"></script>
+    <script src="main.js"></script>
     
 </body>
 </html>
